@@ -237,27 +237,32 @@
     if (p.id === 'chief') {
       return `
         <div class="p-5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5">
+          <p class="text-[12.5px] leading-relaxed p-3 rounded-lg mb-3.5" style="background: var(--cream); color: var(--forest);">
+            <strong>How a real morning works:</strong> Viv reads my calendar and inbox to draft the day's plan and replies, Tara handles parallel MBA &amp; PM Club tasks, 6 code checks verify every draft, and I approve the final table in 15 minutes.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div class="flex flex-wrap gap-1.5">
               <button type="button" class="chief-tab px-3 py-1 rounded-full text-xs font-bold cursor-pointer border" data-ctab="gates" style="background: var(--forest); color: var(--cream); border-color: var(--forest);">6-Gate Demo</button>
               <button type="button" class="chief-tab px-3 py-1 rounded-full text-xs font-bold cursor-pointer border" data-ctab="flow" style="background: transparent; color: var(--ink); border-color: var(--rule-dark);">Flowchart</button>
               <button type="button" class="chief-tab px-3 py-1 rounded-full text-xs font-bold cursor-pointer border" data-ctab="roadmap" style="background: transparent; color: var(--ink); border-color: var(--rule-dark);">Roadmap (v1&#8594;Next)</button>
             </div>
             <div class="flex gap-1.5">
-              <button type="button" id="c-bad" class="px-2.5 py-1 rounded-full text-[11px] font-bold cursor-pointer border" style="background: rgba(190,18,60,0.09); border-color: #be123c; color: #be123c;">Bad draft</button>
-              <button type="button" id="c-good" class="px-2.5 py-1 rounded-full text-[11px] font-bold cursor-pointer border" style="background: rgba(21,128,61,0.09); border-color: #15803d; color: #15803d;">Good draft</button>
+              <button type="button" id="c-bad" class="px-2.5 py-1 rounded-full text-[11px] font-bold cursor-pointer border" style="background: rgba(190,18,60,0.09); border-color: #be123c; color: #be123c;">Test bad draft</button>
+              <button type="button" id="c-good" class="px-2.5 py-1 rounded-full text-[11px] font-bold cursor-pointer border" style="background: rgba(21,128,61,0.09); border-color: #15803d; color: #15803d;">Test good draft</button>
             </div>
           </div>
 
           <!-- TAB 1: 6-GATE DEMO -->
           <div id="c-panel-gates" class="space-y-1.5">
-            <div class="gate-pill" data-ng="1"><span><strong>1. Truth</strong> · Live calendar &amp; sent mail first</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
-            <div class="gate-pill" data-ng="2"><span><strong>2. Nothing lost</strong> · Saved items cleared first</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
-            <div class="gate-pill" data-ng="3"><span><strong>3. Draft</strong> · Live source + script-checked</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
-            <div class="gate-pill" data-ng="4"><span><strong>4. Right box</strong> · Zero leftover details</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
-            <div class="gate-pill" data-ng="5"><span><strong>5. Safe send</strong> · Stops if note box fails</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
-            <div class="gate-pill" data-ng="6"><span><strong>6. Ready</strong> · Script passes + my final approval</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
-            <p id="c-log" class="font-mono-ui text-[11.5px] pt-2" style="color: var(--ink-muted);">Click "Bad draft" (stops at Gate 3) or "Good draft" (passes all 6).</p>
+            <div id="c-sample-box" class="hidden p-2.5 rounded-lg border text-[12px] font-mono-ui mb-2" style="background: var(--cream); border-color: var(--rule-dark); color: var(--ink);"></div>
+            <div class="gate-pill" data-ng="1"><span><strong>1. Truth</strong> · Reads live calendar &amp; sent mail (no guessing)</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
+            <div class="gate-pill" data-ng="2"><span><strong>2. Nothing lost</strong> · Clears yesterday's saved items first</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
+            <div class="gate-pill" data-ng="3"><span><strong>3. Draft</strong> · Written from real source + checked by code</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
+            <div class="gate-pill" data-ng="4"><span><strong>4. Right box</strong> · Verifies recipient &amp; clears old draft text</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
+            <div class="gate-pill" data-ng="5"><span><strong>5. Safe send</strong> · Halts if reply box fails (no blank sends)</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
+            <div class="gate-pill" data-ng="6"><span><strong>6. Ready</strong> · All checks pass before I approve final send</span><span class="nst font-mono-ui text-[10.5px]">IDLE</span></div>
+            <p id="c-log" class="font-mono-ui text-[11.5px] pt-2" style="color: var(--ink-muted);">Click "Test bad draft" or "Test good draft" to see an example message run through the 6 gates.</p>
           </div>
 
           <!-- TAB 2: SYSTEM ARCHITECTURE FLOWCHART -->
@@ -550,7 +555,14 @@
           if (st) st.textContent = 'IDLE';
         });
         const log = document.getElementById('c-log');
-        if (log) log.textContent = isBad ? 'Testing flawed draft...' : 'Testing clean draft...';
+        const sampleBox = document.getElementById('c-sample-box');
+        if (sampleBox) {
+          sampleBox.classList.remove('hidden');
+          sampleBox.innerHTML = isBad
+            ? '<strong>Sample flawed reply:</strong> "Hi Alex, loved the panel; here is an unverified claim I guessed from memory..."'
+            : '<strong>Sample grounded reply:</strong> "Hi Alex, thanks for speaking at the HEC PM Club panel. Here are the 3 follow-up notes we agreed on."';
+        }
+        if (log) log.textContent = isBad ? 'Checking flawed reply against 6 code gates...' : 'Checking grounded reply against 6 code gates...';
 
         for (let i = 1; i <= 6; i += 1) {
           activeTimers.push(
@@ -570,7 +582,7 @@
                   }
                 }
                 if (log) {
-                  log.textContent = 'STOPPED AT GATE 3 (DRAFT): Script caught a rule violation before Gates 4 to 6 ran.';
+                  log.textContent = 'STOPPED AT GATE 3 (DRAFT): Script caught an unverified claim and forbidden semicolon before it ever reached my review table.';
                   log.style.color = '#be123c';
                 }
                 return;
@@ -579,7 +591,7 @@
               el.classList.add('pass');
               if (st) st.textContent = 'PASS';
               if (!isBad && i === 6 && log) {
-                log.textContent = 'ALL 6 GATES PASSED: Verified from live source and queued for my final approval.';
+                log.textContent = 'ALL 6 GATES PASSED: Grounded in real context, verified, and queued in my 15-min review table. Nothing sends until I approve.';
                 log.style.color = '#15803d';
               }
             }, (i - 1) * 230)
