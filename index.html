@@ -29,7 +29,7 @@
       </a>
 
       <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium" style="color: rgba(244, 239, 230, 0.85);" aria-label="Primary">
-        <button type="button" data-open-modal="summary" class="bg-transparent border-0 p-0 cursor-pointer font-semibold hover:opacity-100" style="color: var(--mustard);">Recruiter Brief</button>
+        <button type="button" data-open-modal="summary" class="bg-transparent border-0 p-0 cursor-pointer font-semibold hover:opacity-100" style="color: var(--mustard);">Me, in 60 seconds</button>
         <a href="#work" class="no-underline hover:opacity-100 opacity-85 transition">Selected Work</a>
         <a href="#experience" class="no-underline hover:opacity-100 opacity-85 transition">Experience</a>
         <a href="https://www.linkedin.com/in/tarbiyajamil" target="_blank" rel="noopener" class="no-underline hover:opacity-100 opacity-85 transition">LinkedIn &#8599;</a>
@@ -48,7 +48,7 @@
     <section class="relative overflow-hidden pt-12 sm:pt-16 pb-14 sm:pb-16" style="background: var(--forest); color: var(--cream);">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <!-- Left: Warm Studio Portrait Collage (Clean & Uncluttered) -->
+          <!-- Left: Warm Studio Portrait Collage + 3D Cartoon Launcher Directly Beneath -->
           <div class="lg:col-span-5">
             <div class="hero-collage">
               <div class="hero-terracotta-block" aria-hidden="true"></div>
@@ -56,6 +56,17 @@
               <div class="hero-photo-frame">
                 <img src="assets/tarbiya-photo.jpg" alt="Tarbiya Jamil portrait" />
               </div>
+            </div>
+            <div class="flex justify-center">
+              <a href="https://tarbiyajamil.vercel.app" target="_blank" rel="noopener" class="cartoon-fab" aria-label="Prefer to play? Try my interactive cartoon portfolio">
+                <span class="cartoon-fab-avatar">
+                  <img src="assets/tarbiya-cartoon.jpg" alt="3D Cartoon Tarbiya with lightbulb" />
+                </span>
+                <span class="leading-tight text-left">
+                  <span class="block font-mono-ui text-[9.5px] uppercase tracking-wider font-bold" style="color: var(--terracotta-dark);">Prefer to play?</span>
+                  <span class="block font-poster text-[15px] font-extrabold">Cartoon Mode &#8599;</span>
+                </span>
+              </a>
             </div>
           </div>
 
@@ -79,7 +90,7 @@
 
             <div class="flex flex-wrap items-center gap-3 mb-7">
               <a href="#work" class="pill-terracotta">Explore Work Wheel &#8595;</a>
-              <button type="button" data-open-modal="summary" class="pill-mustard">15-Sec Recruiter Brief</button>
+              <button type="button" data-open-modal="summary" class="pill-mustard">Me, in 60 seconds</button>
               <button type="button" data-open-modal="resume" class="pill-outline-light">View / Download CV</button>
             </div>
 
@@ -320,63 +331,77 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: 15-SECOND RECRUITER SCORECARD ==================== -->
+  <!-- ==================== MODAL: ME, IN 60 SECONDS (CLEAN 2-COLUMN EDITORIAL SHEET) ==================== -->
   <div id="modal-summary" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="summary-title">
-    <div class="w-full max-w-2xl rounded-2xl shadow-2xl max-h-[90vh] overflow-hidden flex flex-col" style="background: var(--cream); color: var(--ink);">
-      <div class="px-6 py-5 flex items-start justify-between gap-4" style="background: var(--forest); color: var(--cream);">
-        <div>
-          <p class="font-mono-ui text-[10.5px] uppercase tracking-widest mb-1" style="color: var(--mustard);">15-Second Recruiter Brief</p>
-          <h3 id="summary-title" class="font-poster text-2xl sm:text-3xl font-extrabold leading-tight">Tarbiya Jamil · Product Manager</h3>
-        </div>
-        <button type="button" data-close-modal class="pill-outline-light !py-1.5 !px-3.5 !text-xs">Close</button>
+    <div class="w-full max-w-3xl rounded-2xl shadow-2xl max-h-[90vh] overflow-y-auto p-7 sm:p-10" style="background: var(--cream); color: var(--ink);">
+      <div class="flex items-start justify-between gap-4 mb-3">
+        <h3 id="summary-title" class="font-poster text-3xl sm:text-4xl font-extrabold leading-tight" style="color: var(--forest);">Me, in 60 seconds</h3>
+        <button type="button" data-close-modal class="pill-terracotta !py-2 !px-4 !text-xs">Close</button>
       </div>
 
-      <div class="p-6 overflow-y-auto space-y-5">
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-          <div class="p-3.5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
-            <p class="font-mono-ui text-[10px] uppercase tracking-wider mb-1" style="color: var(--terracotta);">Target Roles</p>
-            <p class="font-bold text-[13px]" style="color: var(--forest);">Product Manager Roles</p>
+      <p class="text-[16px] font-medium leading-relaxed mb-7 max-w-2xl" style="color: var(--ink);">
+        10+ years as an engineer, mostly in banking and payments, then an HEC Paris MBA, now moving into product.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 pb-7 mb-6" style="border-bottom: 1px solid var(--rule-dark);">
+        <!-- Left Column: 5 Human-Voiced Proof Points -->
+        <div class="space-y-4">
+          <div>
+            <p class="font-poster text-xl font-extrabold leading-tight" style="color: var(--forest);">25% faster</p>
+            <p class="text-[13.5px] mt-0.5" style="color: var(--ink-muted);">answers from KBC's AI assistant, CSAT up 8%</p>
           </div>
-          <div class="p-3.5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
-            <p class="font-mono-ui text-[10px] uppercase tracking-wider mb-1" style="color: var(--terracotta);">Availability</p>
-            <p class="font-bold text-[13px]" style="color: var(--forest);">Immediate · Open to relocating</p>
+          <div>
+            <p class="font-poster text-xl font-extrabold leading-tight" style="color: var(--forest);">20% below</p>
+            <p class="text-[13.5px] mt-0.5" style="color: var(--ink-muted);">the first ask, in a Worldline partner renegotiation I backed with data</p>
           </div>
-          <div class="p-3.5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
-            <p class="font-mono-ui text-[10px] uppercase tracking-wider mb-1" style="color: var(--terracotta);">Pedigree</p>
-            <p class="font-bold text-[13px]" style="color: var(--forest);">10+ yrs Eng + HEC Paris MBA</p>
+          <div>
+            <p class="font-poster text-xl font-extrabold leading-tight" style="color: var(--forest);">62% adoption</p>
+            <p class="text-[13.5px] mt-0.5" style="color: var(--ink-muted);">of mosAIc, my AI news feed, across my HEC cohort</p>
+          </div>
+          <div>
+            <p class="font-poster text-xl font-extrabold leading-tight" style="color: var(--forest);">31% less</p>
+            <p class="text-[13.5px] mt-0.5" style="color: var(--ink-muted);">tracked food spoilage, after we mapped expiry dates at DXC</p>
+          </div>
+          <div>
+            <p class="font-poster text-xl font-extrabold leading-tight" style="color: var(--forest);">1st place</p>
+            <p class="text-[13.5px] mt-0.5" style="color: var(--ink-muted);">at the Worldline x HEC MBA Hackathon</p>
           </div>
         </div>
 
-        <div>
-          <p class="font-mono-ui text-[10.5px] uppercase tracking-wider mb-2.5 font-semibold" style="color: var(--ink-muted);">Why Shortlist Her</p>
-          <ul class="space-y-2.5 m-0 p-0 list-none text-[13.5px]">
-            <li class="flex items-start gap-2.5 p-3 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
-              <span class="font-mono-ui text-xs font-bold px-2 py-0.5 rounded shrink-0" style="background: var(--forest); color: var(--mustard);">KBC</span>
-              <span>Cut KATE AI latency <strong>-25%</strong> (+8% CSAT), lowered insurance claim losses <strong>-21%</strong>, mitigated <strong>EUR 450K+</strong> GDPR exposure.</span>
-            </li>
-            <li class="flex items-start gap-2.5 p-3 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
-              <span class="font-mono-ui text-xs font-bold px-2 py-0.5 rounded shrink-0" style="background: var(--forest); color: var(--mustard);">WL</span>
-              <span>Ranked <strong>19 → 4</strong> European POS partners (70% value), supported renegotiation <strong>20% below initial ask</strong>, 1st Place Worldline Hackathon.</span>
-            </li>
-            <li class="flex items-start gap-2.5 p-3 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
-              <span class="font-mono-ui text-xs font-bold px-2 py-0.5 rounded shrink-0" style="background: var(--terracotta); color: #fff;">AI</span>
-              <span>Built &amp; shipped <strong>ProdDaily</strong> (20+ live teardowns), <strong>Azaadi</strong> (voice finance AI), <strong>mosAIc</strong> (62% HEC adoption), and <strong>Viv/Tara/Thea</strong> (6-gate OS).</span>
-            </li>
-          </ul>
+        <!-- Right Column: Clean Career Timeline with Vertical Divider -->
+        <div class="space-y-4 md:pl-8 md:border-l" style="border-color: rgba(27, 50, 38, 0.22);">
+          <div>
+            <p class="text-[15px] font-bold" style="color: var(--forest);">Worldline</p>
+            <p class="text-[13.5px]" style="color: var(--ink-muted);">MBA Intern, Product &amp; GTM Strategy, 2026</p>
+          </div>
+          <div>
+            <p class="text-[15px] font-bold" style="color: var(--forest);">KBC</p>
+            <p class="text-[13.5px]" style="color: var(--ink-muted);">Senior Software Engineer, 2022 to 2025</p>
+          </div>
+          <div>
+            <p class="text-[15px] font-bold" style="color: var(--forest);">DXC Technology</p>
+            <p class="text-[13.5px]" style="color: var(--ink-muted);">Technical Lead, 2021 to 2022</p>
+          </div>
+          <div>
+            <p class="text-[15px] font-bold" style="color: var(--forest);">Mindtree, for American Express</p>
+            <p class="text-[13.5px]" style="color: var(--ink-muted);">Module Lead, 2019 to 2021</p>
+          </div>
+          <div>
+            <p class="text-[15px] font-bold" style="color: var(--forest);">Wipro</p>
+            <p class="text-[13.5px]" style="color: var(--ink-muted);">Senior Project Engineer, 2014 to 2019</p>
+          </div>
         </div>
+      </div>
 
-        <div class="pt-4 flex flex-wrap items-center justify-between gap-3" style="border-top: 1px solid var(--rule-dark);">
-          <div class="flex flex-wrap gap-2">
-            <a href="Tarbiya_Jamil_Technical_PM_CV.pdf" download class="pill-terracotta !py-2 !px-4 !text-xs">Download CV &#8595;</a>
-            <a href="mailto:tarbiya.jamil@hec.edu" class="pill-forest !py-2 !px-4 !text-xs">Email Tarbiya</a>
-          </div>
-          <div class="flex items-center gap-4 text-xs font-mono-ui font-semibold" style="color: var(--forest);">
-            <a href="https://www.linkedin.com/in/tarbiyajamil" target="_blank" rel="noopener" class="underline underline-offset-4">LinkedIn &#8599;</a>
-            <a href="https://github.com/tarbiyatj-lab" target="_blank" rel="noopener" class="underline underline-offset-4">GitHub &#8599;</a>
-            <a href="https://proddaily.vercel.app" target="_blank" rel="noopener" class="underline underline-offset-4">ProdDaily &#8599;</a>
-            <a href="https://tarbiyajamil.vercel.app" target="_blank" rel="noopener" class="underline underline-offset-4">Cartoon &#8599;</a>
-          </div>
-        </div>
+      <p class="text-[14px] font-medium mb-6" style="color: var(--ink);">
+        Also: President of the HEC Product Management Club, published poet, and available now, open to relocating.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="Tarbiya_Jamil_Technical_PM_CV.pdf" download class="pill-mustard !py-2.5 !px-5 !text-xs">Download CV &#8595;</a>
+        <a href="mailto:tarbiya.jamil@hec.edu" class="pill-terracotta !py-2.5 !px-5 !text-xs">Email me</a>
+        <a href="https://www.linkedin.com/in/tarbiyajamil" target="_blank" rel="noopener" class="pill-forest !py-2.5 !px-5 !text-xs">LinkedIn &#8599;</a>
+        <a href="https://tarbiyajamil.vercel.app" target="_blank" rel="noopener" class="pill-outline-dark !py-2.5 !px-5 !text-xs">Cartoon version &#8599;</a>
       </div>
     </div>
   </div>
@@ -396,17 +421,6 @@
       </div>
     </div>
   </div>
-
-  <!-- Floating 3D Cartoon Tarbiya Launcher (Always Visible & Playful!) -->
-  <a href="https://tarbiyajamil.vercel.app" target="_blank" rel="noopener" class="cartoon-fab" aria-label="Prefer to play? Try my interactive cartoon portfolio">
-    <span class="cartoon-fab-avatar">
-      <img src="assets/tarbiya-cartoon.jpg" alt="3D Cartoon Tarbiya with lightbulb" />
-    </span>
-    <span class="leading-tight">
-      <span class="block font-mono-ui text-[9.5px] uppercase tracking-wider font-bold" style="color: var(--terracotta-dark);">Prefer to play?</span>
-      <span class="block font-poster text-[15px] font-extrabold">Cartoon Mode &#8599;</span>
-    </span>
-  </a>
 
   <script src="js/app.js"></script>
 </body>

@@ -201,41 +201,38 @@ button:focus-visible {
   filter: contrast(1.03) saturate(0.98);
 }
 
-/* Floating 3D Cartoon Tarbiya Launcher (Bottom-Right — Eye-Catching & Playful!) */
+/* Inline 3D Cartoon Tarbiya Launcher (Centered Directly Beneath Hero Portrait) */
 @keyframes playfulNudge {
   0%, 84%, 100% { transform: translateY(0) rotate(0deg); }
-  88% { transform: translateY(-6px) rotate(-2deg); }
-  92% { transform: translateY(-2px) rotate(2deg); }
-  96% { transform: translateY(-4px) rotate(-1deg); }
+  88% { transform: translateY(-5px) rotate(-1.5deg); }
+  92% { transform: translateY(-1px) rotate(1.5deg); }
+  96% { transform: translateY(-3px) rotate(-0.8deg); }
 }
 
 .cartoon-fab {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  z-index: 60;
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  padding: 7px 18px 7px 8px;
+  margin-top: 20px;
+  padding: 7px 20px 7px 8px;
   border-radius: 9999px;
   background: var(--mustard);
   color: var(--forest-deep);
   text-decoration: none;
   border: 2px solid var(--forest-deep);
-  box-shadow: 0 18px 38px -10px rgba(19, 37, 28, 0.55), 0 0 0 3px rgba(244, 185, 59, 0.35);
+  box-shadow: 0 14px 32px -10px rgba(0, 0, 0, 0.5), 0 0 0 3px rgba(244, 185, 59, 0.28);
   animation: playfulNudge 5.5s ease-in-out infinite;
   transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, box-shadow 0.2s ease;
 }
 .cartoon-fab:hover {
   animation-play-state: paused;
-  transform: translateY(-4px) scale(1.04);
+  transform: translateY(-3px) scale(1.04);
   background: #ffd15c;
-  box-shadow: 0 22px 44px -10px rgba(19, 37, 28, 0.65), 0 0 0 4px rgba(217, 90, 56, 0.45);
+  box-shadow: 0 18px 38px -10px rgba(0, 0, 0, 0.58), 0 0 0 4px rgba(217, 90, 56, 0.45);
 }
 .cartoon-fab-avatar {
-  width: 54px;
-  height: 54px;
+  width: 52px;
+  height: 52px;
   border-radius: 9999px;
   overflow: hidden;
   background: #ffffff;
@@ -252,18 +249,6 @@ button:focus-visible {
   object-fit: cover;
   object-position: center 12%;
   transform: scale(1.35);
-}
-@media (max-width: 640px) {
-  .cartoon-fab {
-    right: 12px;
-    bottom: 12px;
-    padding: 5px 14px 5px 6px;
-    gap: 9px;
-  }
-  .cartoon-fab-avatar {
-    width: 44px;
-    height: 44px;
-  }
 }
 
 /* Quietly Clickable Hero Metrics */
