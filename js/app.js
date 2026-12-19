@@ -61,7 +61,7 @@
       title: 'Banking AI Latency & Risk Systems',
       codename: 'KBC · Senior Software Engineer',
       heroMetric: '-25%',
-      metricSub: 'KATE AI latency · -21% losses',
+      metricSub: 'KATE AI latency · -12% losses',
       cardBg: 'linear-gradient(155deg, #0f4c5c, #082d38)',
       cardInk: '#f0fdfa',
       cardAccent: '#5eead4',
@@ -69,7 +69,7 @@
       problem: 'KBC\'s customer-facing KATE AI banking assistant felt sluggish due to sequential backend lookups, while legacy insurance pipelines carried EUR 450K+ in GDPR exposure.',
       options: 'Swap the AI model alone, add surface caching without fixing compliance, or redesign the backend data path and risk signals together.',
       call: 'Refactored core service orchestration for parallel execution, shipped automated GDPR masking, and built insurance claim risk scoring.',
-      result: '25% faster KATE AI responses (+8% CSAT), 21% lower insurance claim losses, and EUR 450K+ in GDPR exposure mitigated.'
+      result: '25% faster KATE AI responses (+8% CSAT), 12% lower high-risk claim losses, and EUR 450K+ in GDPR exposure mitigated.'
     },
     {
       id: 'worldline',
@@ -331,7 +331,7 @@
               <p class="text-[11px] mt-1" style="color: var(--ink-muted);">KATE AI (+8% CSAT)</p>
             </div>
             <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
-              <p class="font-poster text-2xl font-extrabold leading-none" style="color: var(--forest);">-21%</p>
+              <p class="font-poster text-2xl font-extrabold leading-none" style="color: var(--forest);">-12%</p>
               <p class="text-[11px] mt-1" style="color: var(--ink-muted);">Claim losses</p>
             </div>
             <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
@@ -662,8 +662,8 @@
           <div class="p-5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
             <p class="font-mono-ui text-[10.5px] uppercase tracking-wider mb-1 font-semibold" style="color: var(--terracotta);">DXC Technology</p>
             <h4 class="font-poster text-xl font-bold mb-2" style="color: var(--forest);">Retail Spoilage &amp; Billback</h4>
-            <p class="leading-relaxed mb-3" style="color: var(--ink-muted);">Built expiry-mapping alerts across warehouse inventory systems, stopped annual billback leakage, and moved reporting in-house.</p>
-            <p class="font-mono-ui text-xs font-bold" style="color: var(--forest);">Result: -31% spoilage · $2M+ billback · $300K+ saved</p>
+            <p class="leading-relaxed mb-3" style="color: var(--ink-muted);">Built expiry-mapping alerts across warehouse inventory systems and replaced third-party reporting with an in-house analytics solution.</p>
+            <p class="font-mono-ui text-xs font-bold" style="color: var(--forest);">Result: -31% spoilage · 20% faster insights · EUR 275K+ saved</p>
           </div>
           <div class="p-5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
             <p class="font-mono-ui text-[10.5px] uppercase tracking-wider mb-1 font-semibold" style="color: var(--terracotta);">Sahaay Health · Venture</p>
