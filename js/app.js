@@ -644,7 +644,7 @@
           <div class="p-5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
             <p class="font-mono-ui text-[10.5px] uppercase tracking-wider mb-1 font-semibold" style="color: var(--terracotta);">Mindtree · American Express</p>
             <h4 class="font-poster text-xl font-bold mb-2" style="color: var(--forest);">LATAM Card Automation</h4>
-            <p class="leading-relaxed mb-3" style="color: var(--ink-muted);">Automated lost and stolen card deregistration workflows, fixed a Feb 29 leap-day rewards bug, and led a working-mothers retention initiative.</p>
+            <p class="leading-relaxed mb-3" style="color: var(--ink-muted);">Automated lost and stolen card deregistration workflows, fixed a leap-year rewards bug, and led a working-mothers retention initiative.</p>
             <p class="font-mono-ui text-xs font-bold" style="color: var(--forest);">Result: -30% resolution · -25% errors · $830K saved</p>
           </div>
           <div class="p-5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
