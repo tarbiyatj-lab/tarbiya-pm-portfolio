@@ -58,18 +58,18 @@
       id: 'kbc',
       num: '04',
       shortLabel: 'KBC Banking AI',
-      title: 'Banking AI Latency & Risk Systems',
-      codename: 'KBC · Senior Software Engineer',
+      title: 'Banking AI Speed & Risk Systems',
+      codename: 'KBC · Senior Software Engineer & Project Lead',
       heroMetric: '-25%',
-      metricSub: 'KATE AI latency · -12% losses',
+      metricSub: 'KATE response time · +8% CSAT',
       cardBg: 'linear-gradient(155deg, #0f4c5c, #082d38)',
       cardInk: '#f0fdfa',
       cardAccent: '#5eead4',
       cardTag: 'ENTERPRISE BANKING',
-      problem: 'KBC\'s customer-facing KATE AI banking assistant felt sluggish due to sequential backend lookups, while legacy insurance pipelines carried EUR 450K+ in GDPR exposure.',
-      options: 'Swap the AI model alone, add surface caching without fixing compliance, or redesign the backend data path and risk signals together.',
-      call: 'Refactored core service orchestration for parallel execution, shipped automated GDPR masking, and built insurance claim risk scoring.',
-      result: '25% faster KATE AI responses (+8% CSAT), 12% lower high-risk claim losses, and EUR 450K+ in GDPR exposure mitigated.'
+      problem: 'KBC\'s customer-facing AI assistant, KATE, slowed down at peak hours. Live branch work and automated flows were competing for the same SQL data.',
+      options: 'Keep tuning the AI alone, or also check what it was waiting for in the database.',
+      call: 'Improved intent recognition and resolved the SQL contention. Separately, led the rollout of predictive risk scoring for underwriters and prioritized a compliance roadmap that automated outdated data removal.',
+      result: '25% lower peak-hour response times (+8% CSAT), 12% lower losses on high-risk claims, and EUR 450K+ less regulatory exposure.'
     },
     {
       id: 'worldline',
@@ -83,10 +83,10 @@
       cardInk: '#f4efe6',
       cardAccent: '#f4b93b',
       cardTag: 'PAYMENTS GTM',
-      problem: 'Worldline tracked 19 point-of-sale (POS) software partners across 5 European markets in scattered spreadsheets, making partner prioritization and fee renewals slow.',
-      options: 'Keep regional teams negotiating case by case, or build one comparable scoring framework across commercial, technical, and regional fit.',
-      call: 'Built an LLM-assisted scoring model across all 19 providers and tracked 124 roadmap initiatives across 18 engineering and commercial teams.',
-      result: 'Identified 4 partners driving 70% of commercial value and supported a renegotiation 20% below the initial ask. 1st place Worldline x HEC Hackathon (EUR 67B TAM).'
+      problem: 'Worldline needed to know how a white-label POS rail partnership compared with 19 SMB POS providers across 5 European regions.',
+      options: 'Judge providers case by case, or score all 19 the same way.',
+      call: 'Built an LLM-powered scoring tool across all 19 providers, and launched an automated GTM tracking tool covering 124 initiatives and 18 product, engineering, and commercial teams.',
+      result: 'Showed that 70% of commercial value sat in 4 partners and supported a renegotiation 20% below the initial ask. Also won the Worldline x HEC Hackathon 2026.'
     },
     {
       id: 'more',
@@ -326,17 +326,17 @@
       return `
         <div class="space-y-3.5">
           <div class="grid grid-cols-3 gap-2.5">
-            <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
+            <div class="px-2 py-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
               <p class="font-poster text-2xl font-extrabold leading-none" style="color: #0f4c5c;">-25%</p>
               <p class="text-[11px] mt-1" style="color: var(--ink-muted);">KATE AI (+8% CSAT)</p>
             </div>
-            <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
+            <div class="px-2 py-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
               <p class="font-poster text-2xl font-extrabold leading-none" style="color: var(--forest);">-12%</p>
-              <p class="text-[11px] mt-1" style="color: var(--ink-muted);">Claim losses</p>
+              <p class="text-[11px] mt-1" style="color: var(--ink-muted);">High-risk claim losses</p>
             </div>
-            <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
+            <div class="px-2 py-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
               <p class="font-mono-ui text-sm font-bold leading-tight" style="color: var(--terracotta);">EUR 450K+</p>
-              <p class="text-[11px] mt-1" style="color: var(--ink-muted);">GDPR mitigated</p>
+              <p class="text-[11px] mt-1" style="color: var(--ink-muted);">Less regulatory exposure</p>
             </div>
           </div>
 
@@ -351,23 +351,23 @@
 
             <div class="space-y-2.5 text-xs font-mono-ui mb-3.5">
               <div>
-                <div class="flex justify-between mb-1"><span>1. Core Bank Lookup</span><span id="kbc-s1">Parallel</span></div>
+                <div class="flex justify-between mb-1"><span>1. Live branch flows</span><span id="kbc-s1">Clear</span></div>
                 <div class="w-full h-2 rounded-full" style="background: var(--cream-dark);"><div id="kbc-b1" class="h-full rounded-full transition-all duration-500" style="width: 48%; background: #0f4c5c;"></div></div>
               </div>
               <div>
-                <div class="flex justify-between mb-1"><span>2. Automated GDPR Masking</span><span id="kbc-s2">Concurrent</span></div>
+                <div class="flex justify-between mb-1"><span>2. Automated flows (KATE)</span><span id="kbc-s2">Clear</span></div>
                 <div class="w-full h-2 rounded-full" style="background: var(--cream-dark);"><div id="kbc-b2" class="h-full rounded-full transition-all duration-500" style="width: 36%; background: #15803d;"></div></div>
               </div>
               <div>
-                <div class="flex justify-between mb-1"><span>3. Total KATE Wait Time</span><span id="kbc-s3">75% (-25%)</span></div>
+                <div class="flex justify-between mb-1"><span>3. Peak-hour response time</span><span id="kbc-s3">75% (-25%)</span></div>
                 <div class="w-full h-2.5 rounded-full" style="background: var(--cream-dark);"><div id="kbc-bar" class="h-full rounded-full transition-all duration-500" style="width: 75%; background: #0f4c5c;"></div></div>
               </div>
             </div>
-            <p id="kbc-desc" class="text-[12.5px] leading-relaxed" style="color: var(--ink-muted);">Parallel banking lookups + automated GDPR masking cut KATE AI wait time by 25% (+8% CSAT) while eliminating legacy compliance risk.</p>
+            <p id="kbc-desc" class="text-[12.5px] leading-relaxed" style="color: var(--ink-muted);">Better intent recognition and no more SQL contention between live branch and automated flows cut peak-hour response times by 25% (+8% CSAT).</p>
           </div>
 
           <div class="p-4 rounded-xl border-l-4 text-[13px]" style="background: rgba(27, 50, 38, 0.06); border-color: var(--forest);">
-            <strong style="color: var(--forest);">What I said no to:</strong> Swapping the AI model alone or adding a quick cache over raw PII, which would have masked latency briefly while widening GDPR exposure.
+            <strong style="color: var(--forest);">What I said no to:</strong> Treating it as an AI problem alone. Better intent recognition helped, but the SQL contention had to go too.
           </div>
         </div>
       `;
@@ -377,15 +377,15 @@
       return `
         <div class="space-y-3.5">
           <div class="grid grid-cols-3 gap-2.5">
-            <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
+            <div class="px-2 py-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
               <p class="font-poster text-2xl font-extrabold leading-none" style="color: var(--forest);">19&#8594;4</p>
               <p class="text-[11px] mt-1" style="color: var(--ink-muted);">70% of value</p>
             </div>
-            <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
+            <div class="px-2 py-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
               <p class="font-poster text-2xl font-extrabold leading-none" style="color: var(--terracotta);">20%</p>
               <p class="text-[11px] mt-1" style="color: var(--ink-muted);">Below initial ask</p>
             </div>
-            <div class="p-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
+            <div class="px-2 py-3.5 rounded-xl bg-white border text-center" style="border-color: var(--rule-dark);">
               <p class="font-mono-ui text-sm font-bold leading-tight" style="color: var(--forest);">124 / 18</p>
               <p class="text-[11px] mt-1" style="color: var(--ink-muted);">Initiatives / teams</p>
             </div>
@@ -399,18 +399,14 @@
                 <div class="w-full h-2.5 rounded-full" style="background: var(--cream-dark);"><div class="h-full rounded-full" style="width: 70%; background: var(--forest);"></div></div>
               </div>
               <div>
-                <div class="flex justify-between mb-1"><span>Next 6 Regional Partners</span><span>21% of value</span></div>
-                <div class="w-full h-2.5 rounded-full" style="background: var(--cream-dark);"><div class="h-full rounded-full" style="width: 21%; background: var(--mustard);"></div></div>
-              </div>
-              <div>
-                <div class="flex justify-between mb-1"><span>Remaining 9 Tail Providers</span><span>9% of value</span></div>
-                <div class="w-full h-2.5 rounded-full" style="background: var(--cream-dark);"><div class="h-full rounded-full" style="width: 9%; background: var(--terracotta);"></div></div>
+                <div class="flex justify-between mb-1"><span>Other 15 providers</span><span>30% of value</span></div>
+                <div class="w-full h-2.5 rounded-full" style="background: var(--cream-dark);"><div class="h-full rounded-full" style="width: 30%; background: var(--mustard);"></div></div>
               </div>
             </div>
           </div>
 
           <div class="p-4 rounded-xl border-l-4 text-[13px]" style="background: rgba(244, 185, 59, 0.16); border-color: var(--mustard);">
-            <strong style="color: var(--forest);">What I said no to:</strong> Treating all 19 regional partners equally or negotiating renewals country-by-country without a unified scoring yardstick.
+            <strong style="color: var(--forest);">What I said no to:</strong> Treating all 19 regional partners equally or negotiating without a shared way to score them.
           </div>
         </div>
       `;
@@ -419,8 +415,8 @@
     return `
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[13px]">
         <div class="p-4 rounded-xl bg-white border" style="border-color: var(--rule-dark);"><strong>mosAIc (HEC Paris):</strong> Campus AI news feed adopted by <strong>62%</strong> of my MBA cohort.</div>
-        <div class="p-4 rounded-xl bg-white border" style="border-color: var(--rule-dark);"><strong>Mindtree (AMEX):</strong> -30% LATAM card resolution, -25% errors, Feb 29 fix, $830K childcare retention.</div>
-        <div class="p-4 rounded-xl bg-white border" style="border-color: var(--rule-dark);"><strong>DXC Technology:</strong> -31% food spoilage, $2M+ billback saved, $300K+ saved moving reporting in-house.</div>
+        <div class="p-4 rounded-xl bg-white border" style="border-color: var(--rule-dark);"><strong>Mindtree (AMEX):</strong> -30% LATAM card resolution time, -25% operator errors, rewards protected across 20M+ AMEX accounts on Feb 29.</div>
+        <div class="p-4 rounded-xl bg-white border" style="border-color: var(--rule-dark);"><strong>DXC Technology:</strong> -31% tracked perishable spoilage, 20% faster insights, EUR 275K+ saved moving reporting in-house.</div>
         <div class="p-4 rounded-xl bg-white border" style="border-color: var(--rule-dark);"><strong>Sahaay Health:</strong> 40 primary interviews, 70 partner care facilities, EUR 3.6M recurring revenue model.</div>
       </div>
     `;
@@ -623,13 +619,13 @@
           if (b1) { b1.style.width = isBefore ? '72%' : '48%'; b1.style.background = isBefore ? 'var(--terracotta)' : '#0f4c5c'; }
           if (b2) { b2.style.width = isBefore ? '28%' : '36%'; b2.style.background = isBefore ? '#b45309' : '#15803d'; }
           if (bar) { bar.style.width = isBefore ? '100%' : '75%'; bar.style.background = isBefore ? 'var(--terracotta)' : '#0f4c5c'; }
-          if (s1) s1.textContent = isBefore ? 'Sequential' : 'Parallel';
-          if (s2) s2.textContent = isBefore ? 'Manual / Raw PII' : 'Concurrent';
+          if (s1) s1.textContent = isBefore ? 'Blocked' : 'Clear';
+          if (s2) s2.textContent = isBefore ? 'Waiting' : 'Clear';
           if (s3) s3.textContent = isBefore ? '100% baseline' : '75% (-25%)';
           if (desc) {
             desc.textContent = isBefore
-              ? 'Before: Sequential blocking core banking queries slowed KATE AI responses, while legacy insurance pipelines carried EUR 450K+ in GDPR exposure.'
-              : 'Parallel banking lookups + automated GDPR masking cut KATE AI wait time by 25% (+8% CSAT) while eliminating legacy compliance risk.';
+              ? 'Before: at peak hours, live branch work and automated flows competed for the same SQL data, so KATE kept customers waiting.'
+              : 'Better intent recognition and no more SQL contention between live branch and automated flows cut peak-hour response times by 25% (+8% CSAT).';
           }
         });
       });
@@ -656,12 +652,12 @@
           <div class="p-5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
             <p class="font-mono-ui text-[10.5px] uppercase tracking-wider mb-1 font-semibold" style="color: var(--terracotta);">Mindtree · American Express</p>
             <h4 class="font-poster text-xl font-bold mb-2" style="color: var(--forest);">LATAM Card Automation</h4>
-            <p class="leading-relaxed mb-3" style="color: var(--ink-muted);">Automated lost and stolen card deregistration workflows, fixed a leap-year rewards bug, and led a working-mothers retention initiative.</p>
-            <p class="font-mono-ui text-xs font-bold" style="color: var(--forest);">Result: -30% resolution · -25% errors · $830K saved</p>
+            <p class="leading-relaxed mb-3" style="color: var(--ink-muted);">Automated lost and stolen card deregistration workflows, led recovery from a Feb 29 rewards failure across 20M+ accounts, and led an on-site childcare launch with HR.</p>
+            <p class="font-mono-ui text-xs font-bold" style="color: var(--forest);">Result: -30% resolution time · -25% errors · 20M+ accounts protected</p>
           </div>
           <div class="p-5 rounded-xl bg-white border" style="border-color: var(--rule-dark);">
             <p class="font-mono-ui text-[10.5px] uppercase tracking-wider mb-1 font-semibold" style="color: var(--terracotta);">DXC Technology</p>
-            <h4 class="font-poster text-xl font-bold mb-2" style="color: var(--forest);">Retail Spoilage &amp; Billback</h4>
+            <h4 class="font-poster text-xl font-bold mb-2" style="color: var(--forest);">Retail Spoilage &amp; Reporting</h4>
             <p class="leading-relaxed mb-3" style="color: var(--ink-muted);">Built expiry-mapping alerts across warehouse inventory systems and replaced third-party reporting with an in-house analytics solution.</p>
             <p class="font-mono-ui text-xs font-bold" style="color: var(--forest);">Result: -31% spoilage · 20% faster insights · EUR 275K+ saved</p>
           </div>
