@@ -757,6 +757,14 @@
   };
 
   openCenteredBtn?.addEventListener('click', () => openProjectModal(activeIdx));
+  document.querySelectorAll('[data-metric-project]').forEach((btn) => {
+    btn.addEventListener('click', () => openProjectModal(Number(btn.getAttribute('data-metric-project'))));
+  });
+  document.querySelectorAll('[data-metric-jump]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.getElementById(btn.getAttribute('data-metric-jump'))?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
   document.getElementById('proj-modal-prev')?.addEventListener('click', () => {
     setActive(activeIdx - 1);
     renderProjectModalContent(activeIdx);

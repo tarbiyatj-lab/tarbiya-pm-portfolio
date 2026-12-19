@@ -48,7 +48,7 @@
     <section class="relative overflow-hidden pt-12 sm:pt-16 pb-14 sm:pb-16" style="background: var(--forest); color: var(--cream);">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <!-- Left: Warm Studio Portrait Collage + Mustard Circular Cartoon Badge -->
+          <!-- Left: Warm Studio Portrait Collage (Clean, No Coupon Stamp!) -->
           <div class="lg:col-span-5">
             <div class="hero-collage">
               <div class="hero-terracotta-block" aria-hidden="true"></div>
@@ -56,10 +56,16 @@
               <div class="hero-photo-frame">
                 <img src="assets/tarbiya-photo.jpg" alt="Tarbiya Jamil portrait" />
               </div>
-              <a href="https://tarbiyajamil.vercel.app" target="_blank" rel="noopener" class="cartoon-badge-circle" aria-label="Prefer to play? Try the cartoon version">
-                <span class="text-lg leading-none mb-1" aria-hidden="true">&#10024;</span>
-                <span class="font-mono-ui text-[9.5px] uppercase tracking-wider opacity-80">Prefer to play?</span>
-                <span class="font-poster text-[13.5px] font-extrabold mt-0.5 leading-tight" style="color: var(--terracotta-dark);">Cartoon Mode &#8599;</span>
+            </div>
+            <!-- Playful Mini-Avatar + Comic Speech Bubble -->
+            <div class="flex justify-center">
+              <a href="https://tarbiyajamil.vercel.app" target="_blank" rel="noopener" class="cartoon-bubble-link">
+                <span class="cartoon-mini-avatar">
+                  <img src="assets/tarbiya-editorial.jpg" alt="Illustrated Tarbiya avatar" />
+                </span>
+                <span class="cartoon-speech">
+                  Bored of serious portfolios? <span style="color: var(--terracotta-dark); text-decoration: underline;">Try my cartoon site &#8599;</span>
+                </span>
               </a>
             </div>
           </div>
@@ -96,28 +102,28 @@
           </div>
         </div>
 
-        <!-- 5 Verified Headline Metrics directly integrated at the base of the Hero -->
+        <!-- 5 Verified Headline Metrics (Quietly Clickable Straight to Proof) -->
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 mt-14 pt-8" style="border-top: 1px solid var(--rule-light);">
-          <div>
-            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--cream);">10+ yrs</p>
+          <button type="button" class="hero-metric-btn" data-metric-jump="experience">
+            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--cream);">10+ yrs<span class="hero-metric-arrow">&#8595;</span></p>
             <p class="text-[12px] mt-1.5" style="color: rgba(244, 239, 230, 0.7);">Banking &amp; payments</p>
-          </div>
-          <div>
-            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--mustard);">-25%</p>
+          </button>
+          <button type="button" class="hero-metric-btn" data-metric-project="3">
+            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--mustard);">-25%<span class="hero-metric-arrow">&#8599;</span></p>
             <p class="text-[12px] mt-1.5" style="color: rgba(244, 239, 230, 0.7);">KATE AI latency (KBC)</p>
-          </div>
-          <div>
-            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--cream);">-21%</p>
+          </button>
+          <button type="button" class="hero-metric-btn" data-metric-project="3">
+            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--cream);">-21%<span class="hero-metric-arrow">&#8599;</span></p>
             <p class="text-[12px] mt-1.5" style="color: rgba(244, 239, 230, 0.7);">Insurance claim losses</p>
-          </div>
-          <div>
-            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--mustard);">19&#8594;4</p>
+          </button>
+          <button type="button" class="hero-metric-btn" data-metric-project="4">
+            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--mustard);">19&#8594;4<span class="hero-metric-arrow">&#8599;</span></p>
             <p class="text-[12px] mt-1.5" style="color: rgba(244, 239, 230, 0.7);">POS partners (70% value)</p>
-          </div>
-          <div class="col-span-2 sm:col-span-1">
-            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--cream);">62%</p>
+          </button>
+          <button type="button" class="hero-metric-btn col-span-2 sm:col-span-1" data-metric-project="5">
+            <p class="font-poster text-3xl sm:text-4xl font-bold leading-none" style="color: var(--cream);">62%<span class="hero-metric-arrow">&#8599;</span></p>
             <p class="text-[12px] mt-1.5" style="color: rgba(244, 239, 230, 0.7);">HEC adoption (mosAIc)</p>
-          </div>
+          </button>
         </div>
       </div>
     </section>
